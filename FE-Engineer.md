@@ -1,9 +1,9 @@
-1. javascript
+*  javascript
   *  继承
     *  原型继承
   *  跨域
     *  jsonp
     *  iframe
-2. html
+*  html
 
-3. css
+*  css
