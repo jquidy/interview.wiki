@@ -5,6 +5,8 @@
     *  jsonp
     *  iframe
   *  闭包
+  
+  *  垃圾回收
 *  html
   *  html4语义化处理
   *  优化
