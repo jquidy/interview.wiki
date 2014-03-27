@@ -3,8 +3,11 @@
     *  [ECMAScript 继承机制实现](http://www.w3school.com.cn/js/pro_js_inheritance_implementing.asp)
     *  对象冒充 call&apply
     *  原型链
+
       function ClassA() {}
+
       ClassA.prototype.color = "blue";
+
       ClassA.prototype.sayColor = function () {
           alert(this.color);
       }
@@ -12,6 +15,7 @@
       function ClassB() {}
 
       ClassB.prototype = new ClassA();
+
     *  混合方式
   *  跨域
     *  jsonp
