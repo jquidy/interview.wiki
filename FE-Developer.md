@@ -3,17 +3,6 @@
     *  [ECMAScript 继承机制实现](http://www.w3school.com.cn/js/pro_js_inheritance_implementing.asp)
     *  对象冒充 call&apply
     *  原型链
-
-      function ClassA() {}<br/>
-      ClassA.prototype.color = "blue";<br/>
-      ClassA.prototype.sayColor = function () {<br/>
-          alert(this.color);<br/>
-      }
-
-      function ClassB() {}
-
-      ClassB.prototype = new ClassA();
-
       `function ClassA() {
 }
 
