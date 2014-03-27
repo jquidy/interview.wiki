@@ -38,6 +38,8 @@
               alert(this.name);
           };
       </pre>
+
+      [w3c](http://www.w3school.com.cn/js/pro_js_inheritance_implementing.asp)
       
   *  跨域
     *  jsonp
