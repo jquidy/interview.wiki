@@ -1,6 +1,5 @@
  *  javascript
   *  继承
-    *  [ECMAScript 继承机制实现](http://www.w3school.com.cn/js/pro_js_inheritance_implementing.asp)
     *  对象冒充 call&apply
     *  原型链
 
@@ -13,6 +12,27 @@
       ClassB.prototype = new ClassA();
       
     *  混合方式
+      对象冒充和原型链相结合
+      <pre>
+          function ClassA(sColor) {
+              this.color = sColor;
+          }
+
+          ClassA.prototype.sayColor = function () {
+              alert(this.color);
+          };
+
+          function ClassB(sColor, sName) {
+              <code>ClassA.call(this, sColor);</code>
+              this.name = sName;
+          }
+
+          <code>ClassB.prototype = new ClassA();</code>
+
+          ClassB.prototype.sayName = function () {
+              alert(this.name);
+          };
+      </pre>
       
   *  跨域
     *  jsonp
