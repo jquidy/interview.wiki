@@ -5,7 +5,7 @@
     *  原型链
 
       `
-      function ClassA() {}`` ` ``
+      function ClassA() {}<br/>
       ClassA.prototype.color = "blue";
       ClassA.prototype.sayColor = function () {
       alert(this.color);
