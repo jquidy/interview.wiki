@@ -1,5 +1,5 @@
  *  javascript
-  *  继承
+  *  [继承](http://www.w3school.com.cn/js/pro_js_inheritance_implementing.asp)
     *  对象冒充 call&apply
     *  原型链
 
@@ -39,8 +39,6 @@
           };
       </pre>
 
-      [w3c](http://www.w3school.com.cn/js/pro_js_inheritance_implementing.asp)
-      
   *  跨域
     *  jsonp
     *  iframe
