@@ -40,8 +40,12 @@
       </pre>
 
   *  跨域
-    *  jsonp
-    *  iframe
+    *  跨子域，通过document.domain + iframe
+    *  jsonp，通过script标签发送请求，后端返回数据
+    *  location.hash + iframe，tmall.com域名下一个页面嵌入了第三方的页面，第三方的是一些数据报表，这时候想在第三方页面里面的内容变化而导致页面高度变化的时候去让外层容器高度达到高度自适应。
+    *  window.name + iframe
+    *  postMessage + onmessage
+    *  flash
   *  闭包
   
   *  垃圾回收
