@@ -4,12 +4,12 @@
     *  对象冒充 call&apply
     *  原型链
 
-      function ClassA() {}
-      ClassA.prototype.color = "blue";
-      ClassA.prototype.sayColor = function () {
-      alert(this.color);
-      };
-      function ClassB() {}
+      function ClassA() {}<br/>
+      ClassA.prototype.color = "blue";<br/>
+      ClassA.prototype.sayColor = function () {<br/>
+      alert(this.color);<br/>
+      };<br/>
+      function ClassB() {}<br/>
       ClassB.prototype = new ClassA();
       
     *  混合方式
