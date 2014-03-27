@@ -5,13 +5,13 @@
     *  原型链
 
       `
-      function ClassA() {}  
-      ClassA.prototype.color = "blue";
-      ClassA.prototype.sayColor = function () {
-      alert(this.color);
-      };
-      function ClassB() {}
-      ClassB.prototype = new ClassA();
+       function ClassA() {}
+       ClassA.prototype.color = "blue";
+       ClassA.prototype.sayColor = function () {
+       alert(this.color);
+       };
+       function ClassB() {}
+       ClassB.prototype = new ClassA();
       `
 
     *  混合方式
