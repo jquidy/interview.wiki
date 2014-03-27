@@ -3,13 +3,18 @@
     *  对象冒充 call&apply
     *  原型链
 
-      function ClassA() {}<br/>
-      ClassA.prototype.color = "blue";<br/>
-      ClassA.prototype.sayColor = function () {<br/>
-      alert(this.color);<br/>
-      };<br/>
-      function ClassB() {}<br/>
-      ClassB.prototype = new ClassA();
+      <pre>
+          function ClassA() {}
+
+          ClassA.prototype.color = "blue";
+          ClassA.prototype.sayColor = function () {
+              alert(this.color);
+          };
+
+          function ClassB() {}
+
+          <code>ClassB.prototype = new ClassA();</code>
+      </pre>
       
     *  混合方式
       对象冒充和原型链相结合
