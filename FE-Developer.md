@@ -6,8 +6,8 @@
 
       function ClassA() {}<br/>
       ClassA.prototype.color = "blue";<br/>
-      ClassA.prototype.sayColor = function () {
-          alert(this.color);
+      ClassA.prototype.sayColor = function () {<br/>
+          alert(this.color);<br/>
       }
 
       function ClassB() {}
