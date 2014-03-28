@@ -7,14 +7,12 @@
 
       <pre>
       function ClassA() {}
-      
       ClassA.prototype.color = "blue";
       ClassA.prototype.sayColor = function () {
           alert(this.color);
       };
-      
       function ClassB() {}
-      <code>ClassB.prototype = new ClassA();</code>
+      ClassB.prototype = new ClassA();
       </pre>
       
     混合方式，对象冒充和原型链相结合
