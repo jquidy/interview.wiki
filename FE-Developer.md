@@ -1,19 +1,21 @@
  *  javascript
   *  [继承](http://www.w3school.com.cn/js/pro_js_inheritance_implementing.asp)
+    
     对象冒充 call & apply
+    
     原型链
 
       <pre>
-          function ClassA() {}
+      function ClassA() {}
 
-          ClassA.prototype.color = "blue";
-          ClassA.prototype.sayColor = function () {
-              alert(this.color);
-          };
+      ClassA.prototype.color = "blue";
+      ClassA.prototype.sayColor = function () {
+          alert(this.color);
+      };
 
-          function ClassB() {}
+      function ClassB() {}
 
-          <code>ClassB.prototype = new ClassA();</code>
+      <code>ClassB.prototype = new ClassA();</code>
       </pre>
       
     混合方式，对象冒充和原型链相结合
