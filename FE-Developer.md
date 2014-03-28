@@ -47,6 +47,7 @@
     *  postMessage + onmessage
     *  flash
   *  闭包
+    
     当在一个函数中定义另一个函数，且内部函数对外部函数的变量进行了引用，这样的环境就形成了闭包。闭包最长用的场景是Singleton模式
     <pre>
     var singleton = function () {
