@@ -35,11 +35,11 @@
 
   *  跨域
     
-    跨子域，通过document.domain + iframe<br/>
-    jsonp，通过script标签发送请求，后端返回数据</br>
-    location.hash + iframe，tmall.com域名下一个页面嵌入了第三方的页面，第三方的是一些数据报表，这时候想在第三方页面里面的内容变化而导致页面高度变化的时候去让外层容器高度达到高度自适应。<br/>
-    window.name + iframe<br/>
-    postMessage + onmessage<br/>
+    跨子域，通过document.domain + iframe <br/>
+    jsonp，通过script标签发送请求，后端返回数据 </br>
+    location.hash + iframe，tmall.com域名下一个页面嵌入了第三方的页面，第三方的是一些数据报表，这时候想在第三方页面里面的内容变化而导致页面高度变化的时候去让外层容器高度达到高度自适应。 <br/>
+    window.name + iframe <br/>
+    postMessage + onmessage <br/>
     flash
 
   *  闭包
