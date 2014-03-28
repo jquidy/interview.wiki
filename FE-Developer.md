@@ -7,10 +7,12 @@
 
       <pre>
       function ClassA() {}
+      
       ClassA.prototype.color = "blue";
       ClassA.prototype.sayColor = function () {
           alert(this.color);
       };
+      
       function ClassB() {}
       <code>ClassB.prototype = new ClassA();</code>
       </pre>
