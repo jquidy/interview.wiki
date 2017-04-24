@@ -36,6 +36,7 @@
   *  作用域
     js中变量作用域是函数级别的
     js中用var声明的变量没有块级作用域，用let声明的变量有块级作用域
+
     <pre>
     var a = 6;
     function test() {
