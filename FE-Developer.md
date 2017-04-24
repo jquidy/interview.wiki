@@ -33,10 +33,20 @@
       };
       </pre>
 
-  *  作用于
+  *  作用域
+    js中变量作用域是函数级别的
+    js中用var声明的变量没有块级作用域，用let声明的变量有块级作用域
+    <pre>
+    var a = 6;
+    function test() {
+      alert(a);
+      var a = 66;
+      console.log(a);
+    }
 
-    块级作用域
-
+    test();
+    console.log(a);
+    </pre>
   *  跨域
     
     跨子域，通过document.domain + iframe <br/>
